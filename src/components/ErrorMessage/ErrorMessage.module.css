@@ -1,0 +1,13 @@
+.container {
+  text-align: center;
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.text {
+  color: #ef5350;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+}
